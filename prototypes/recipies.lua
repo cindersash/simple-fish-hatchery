@@ -31,8 +31,8 @@ data:extend({
         icon_size = 64,
       }
     },
-    category = "sfh-fish-hatchery",
-    forced_symmetry = "horizontal",
+    categories = {"sfh-fish-hatchery"},
+    allow_productivity = true,
     energy_required = 120,
     ingredients = {
         {type = "item", name = "raw-fish", amount = 4},

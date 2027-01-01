@@ -7,7 +7,7 @@ data:extend({
     icon = "__base__/graphics/icons/storage-tank.png",
     icon_draw_specification = {scale = 1.5, shift = {0, -0.3}},
     flags = {"placeable-neutral", "placeable-player", "player-creation"},
-    minable = {hardness = 0.2, mining_time = 0.25, result = "sfh-fish-hatchery"},
+    minable = {mining_time = 0.25, result = "sfh-fish-hatchery"},
     max_health = 500,
     corpse = "storage-tank-remnants",
     dying_explosion = "storage-tank-explosion",
@@ -42,16 +42,13 @@ data:extend({
           },
       },
     },
-    module_specification = {
-      module_slots = 2
-    },
+    module_slots = 2,
     allowed_effects = {"consumption", "speed", "productivity", "pollution"},
     graphics_set = {
         animation = {
             north = {
                 filename = "__simple-fish-hatchery__/graphics/icons/storage_tank_1.png",
                 priority = "extra-high",
-                frames = 2,
                 width = 219,
                 height = 235,
                 shift = util.by_pixel(-0.25, -1.25),
@@ -60,7 +57,6 @@ data:extend({
             east = {
                 filename = "__simple-fish-hatchery__/graphics/icons/storage_tank_2.png",
                 priority = "extra-high",
-                frames = 2,
                 width = 219,
                 height = 235,
                 shift = util.by_pixel(-0.25, -1.25),
@@ -69,7 +65,6 @@ data:extend({
             south = {
                 filename = "__simple-fish-hatchery__/graphics/icons/storage_tank_1.png",
                 priority = "extra-high",
-                frames = 2,
                 width = 219,
                 height = 235,
                 shift = util.by_pixel(-0.25, -1.25),
@@ -78,7 +73,6 @@ data:extend({
             west = {
                 filename = "__simple-fish-hatchery__/graphics/icons/storage_tank_2.png",
                 priority = "extra-high",
-                frames = 2,
                 width = 219,
                 height = 235,
                 shift = util.by_pixel(-0.25, -1.25),
